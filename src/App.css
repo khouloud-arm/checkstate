@@ -1,0 +1,109 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  /* Soft feminine gradient background */
+  background: linear-gradient(180deg, #fff7fb 0%, #f6f0ff 50%, #fff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  padding: 2rem;
+}
+
+.App-header {
+  width: 100%;
+  max-width: 880px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.8));
+  border-radius: 18px;
+  padding: 2.25rem;
+  box-shadow: 0 10px 30px rgba(115, 85, 130, 0.12);
+  color: #2b2130;
+}
+
+/* Title */
+.App-header h1 {
+  margin: 0 0 1rem 0;
+  font-size: 1.6rem;
+  color: #5a2a52; /* deep feminine tone */
+  letter-spacing: -0.3px;
+}
+
+/* Toggle button: polished, rounded, gradient */
+.toggle-btn {
+  background: linear-gradient(90deg, #ff9ccf 0%, #b99cff 100%);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(185, 140, 205, 0.18);
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.toggle-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Profile card */
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 1.25rem auto;
+  padding: 1rem 1.25rem;
+  max-width: 720px;
+  background: linear-gradient(180deg, #ffffff 0%, #fffafc 100%);
+  border-radius: 14px;
+  box-shadow: 0 14px 30px rgba(118, 74, 119, 0.08);
+  border: 1px solid rgba(150, 110, 140, 0.06);
+}
+
+.avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 6px solid rgba(255,255,255,0.85);
+  box-shadow: 0 8px 18px rgba(139, 89, 139, 0.14);
+}
+
+.profile-body {
+  text-align: left;
+}
+
+.name {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.25rem;
+  color: #3b2133;
+}
+
+.profession {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #8b5b80;
+  font-weight: 600;
+}
+
+.bio {
+  margin: 0.5rem 0 0 0;
+  color: #58424d;
+  line-height: 1.4;
+  max-width: 56ch;
+}
+
+.elapsed {
+  margin-top: 1.25rem;
+  color: #7a5a73;
+}
+
+/* Responsive tweaks */
+@media (max-width: 560px) {
+  .profile-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .profile-body { text-align: center; }
+}
+

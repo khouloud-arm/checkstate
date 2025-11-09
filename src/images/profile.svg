@@ -1,0 +1,24 @@
+<!-- Simple feminine-styled SVG avatar (local placeholder) -->
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f7c4d9"/>
+      <stop offset="100%" stop-color="#d9b3f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="24" fill="url(#g)"/>
+  <!-- Hair -->
+  <ellipse cx="100" cy="85" rx="48" ry="42" fill="#3b2d2a" opacity="0.9"/>
+  <!-- Face -->
+  <circle cx="100" cy="95" r="32" fill="#ffd9c9"/>
+  <!-- Eyes -->
+  <ellipse cx="88" cy="95" rx="4" ry="3" fill="#2b2b2b"/>
+  <ellipse cx="112" cy="95" rx="4" ry="3" fill="#2b2b2b"/>
+  <!-- Smile -->
+  <path d="M88 108 Q100 118 112 108" stroke="#2b2b2b" stroke-width="2" fill="transparent" stroke-linecap="round"/>
+  <!-- Blush -->
+  <ellipse cx="80" cy="102" rx="6" ry="3" fill="#ffb6c1" opacity="0.6"/>
+  <ellipse cx="120" cy="102" rx="6" ry="3" fill="#ffb6c1" opacity="0.6"/>
+  <!-- Collar -->
+  <path d="M60 140 Q100 120 140 140 L140 160 L60 160 Z" fill="#ffffff" opacity="0.9"/>
+</svg>
